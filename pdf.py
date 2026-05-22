@@ -17,8 +17,8 @@ from reportlab.platypus.flowables import Flowable
 # ─────────────────────────────────────────────
 # OUTPUT PATH
 # ─────────────────────────────────────────────
-OUT = "/home/ubuntu/BSc_Physics_Practicals.pdf"
-IMG_DIR = "/root/imgs"
+OUT = "BSc_Physics_Practicals.pdf"
+IMG_DIR = "imgs"
 os.makedirs(IMG_DIR, exist_ok=True)
 
 # ─────────────────────────────────────────────
